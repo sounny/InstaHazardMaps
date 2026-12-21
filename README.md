@@ -112,3 +112,21 @@ MIT © 2025 InstaHazard Map Codex contributors
 ⸻
 
 Built with ❤️ and Codex CLI.
+
+Mission scaffolding CLI
+-----------------------
+Generate a structured first-responder mission packet and a Codex-ready prompt:
+
+```bash
+python -m hazardwatch.mission_scaffold \
+  --incident-name "Hurricane Idalia" \
+  --hazard-type "Flood" \
+  --location "Suwannee County, FL" \
+  --date-range "2024-08-30/2024-09-02" \
+  --priority-layer "Flood extent" \
+  --priority-layer "Road blockage" \
+  --requester "Suwannee County EOC" \
+  --notes "Prioritize hospitals and shelters"
+```
+
+This writes `output/mission_packet.json` and prints a reusable prompt that can be passed to Codex CLI for automated workflow generation.
